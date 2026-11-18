@@ -14,6 +14,10 @@ transmission." *PLOS ONE* 2022; 17(9): e0274575, published 30 September 2022.
 [doi:10.1371/journal.pone.0274575](https://doi.org/10.1371/journal.pone.0274575) ·
 [Europe PMC](https://europepmc.org/article/PMC/PMC9524653).
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Dataset
 
 The supplementary file S1 Data (`pone.0274575.s001.xlsx`, sheets Fig 4 to Fig 33) holds the data behind the paper's figures. The Data Availability statement says "All relevant data are within the article and its Supporting Information files." Three sheets matter here:
@@ -210,7 +214,3 @@ cd rngdetect_replay_kit && python replay.py && octave --no-gui --quiet replay.m
 ```
 
 **Funding stated** (Funding statement). "National Natural Science Foundation of China (No.51675060). The funders had no role in study design, data collection and analysis, decision to publish, or preparation of the manuscript."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
